@@ -1,0 +1,14 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/AnUltraLogger-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: An Ultra Logger
+## Notes: Lightweight stall timing and transition diagnostics for WoW 3.3.5a; per-addon memory attribution is opt-in.
+## Author: Sinus_Iridum
+## Version: 1.05.002
+## X-Maintainer: Sinus_Iridum
+## X-AnUltraLoggerBuild: WotLK 3.3.5a v1.05.002
+## X-Previous-Release: 1.05.000
+## SavedVariables: AnUltraLoggerDB
+
+Core.lua
+UI.lua

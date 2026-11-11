@@ -1,0 +1,4 @@
+AnUltraLogger v1.05.002
+
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.

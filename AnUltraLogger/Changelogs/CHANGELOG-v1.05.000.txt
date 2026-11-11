@@ -1,0 +1,8 @@
+AnUltraLogger v1.05.000
+
+- Moved the selectable-report helper to the former title position and replaced its old
+  location with a blue Config button.
+- Added a single scrollable Config page, with general settings, diagnostics,
+  thresholds/retention, and system actions.
+- Added consistent separator lines to status, incident, transition, and login reports
+  without removing diagnostic fields.

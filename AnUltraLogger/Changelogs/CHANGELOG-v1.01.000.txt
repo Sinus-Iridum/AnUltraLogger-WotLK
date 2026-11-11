@@ -1,0 +1,5 @@
+AnUltraLogger v1.01.000
+
+- Added stall-to-transition correlation with explicit overlap/adjacency labels.
+- Added relative transition timeline and linked stall markers.
+- Added baseline-freshness validation for incident CPU/memory comparisons.

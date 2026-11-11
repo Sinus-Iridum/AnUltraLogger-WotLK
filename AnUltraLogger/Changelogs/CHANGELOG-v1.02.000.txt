@@ -1,0 +1,7 @@
+AnUltraLogger v1.02.000
+
+- Added /aul deep on|off and /aul deep status (with /aul memory alias) for explicit
+  opt-in memory diagnostics.
+- Disabled per-addon memory attribution by default.
+- Enabling deep diagnostics takes a measured baseline and warns about potential UI
+  pauses.

@@ -1,0 +1,3 @@
+AnUltraLogger v1.05.001
+
+- Replaced the CPU profiling toggle with separate enable and disable buttons.

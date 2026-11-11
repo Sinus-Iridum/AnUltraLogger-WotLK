@@ -1,0 +1,10 @@
+AnUltraLogger v1.03.000
+
+- Added a bounded rolling CPU snapshot history (up to 180 seconds / 80 samples) so
+  stall analysis can select the nearest pre-stall profiler sample instead of relying
+  only on a mutable latest baseline.
+- Added a 120-second login initialization capture beginning at PLAYER_LOGIN, with
+  PLAYER_ENTERING_WORLD kept distinct, recent pre-login event seeding, compressed
+  event timeline, and related-stall markers.
+- Added /aul login, a Login tab in the report UI, login captures in /aul export, and
+  bounded persistence of the latest 10 login captures.

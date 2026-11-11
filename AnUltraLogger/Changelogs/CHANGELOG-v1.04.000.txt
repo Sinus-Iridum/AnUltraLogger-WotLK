@@ -1,0 +1,7 @@
+AnUltraLogger v1.04.000
+
+- Removed the bundled static audit watchlist, including personalized addon names,
+  ranks, and setup-specific A/B-test notes.
+- Replaced the old suspect view with a dynamic inventory read from the WoW 3.3.5a
+  addon registry when opened.
+- Removed static-audit badges and diagnosis wording from CPU reports.
